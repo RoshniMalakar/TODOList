@@ -1,0 +1,82 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  font-family: fantasy;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.main {
+  background-color: rgb(255, 248, 239);
+  min-height: 100vh;
+  justify-content: left;
+  text-align: left;
+}
+.main .navbar {
+  display: flex;
+  align-items: center;
+  background-color: brown;
+  text-align: left;
+  color: white;
+  font-weight: 500;
+  padding: 5px 15px;
+}
+.main .input {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  align-items: end;
+}
+.main .input input {
+  border: none;
+  border-bottom: 1px solid black;
+  font-size: 18px;
+  padding: 10px;
+  background-color: rgb(255, 248, 239);
+}
+.main .input input:focus {
+  outline: none;
+}
+.main .input input::placeholder {
+  color: black;
+}
+.main .input button {
+  padding: 5px 20px;
+  font-size: 18px;
+  border: none;
+  background-color: rgb(12, 177, 12);
+  border-radius: 5px;
+}
+.main .show {
+  padding: 10px;
+  color: black;
+}
+.main .show .list {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 10px 0px;
+}
+.main .show span {
+  font-weight: 400;
+  font-size: 20px;
+}
+.main .show .update {
+  background-color: yellowgreen;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  color: white;
+}
+.main .show .delete {
+  background-color: red;
+  padding:5px 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  color: white;
+}
